@@ -1,0 +1,2104 @@
+# XBMC Media Center language file
+# Addon Name: embuary
+# Addon id: skin.embuary
+# Addon Provider: sualfred
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: skin.ftv pvr mod\n"
+"Report-Msgid-Bugs-To: translations@kodi.tv\n"
+"POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"PO-Revision-Date: 2026-12-15 17:18+0000\n"
+"Last-Translator: Xean <xeanhort007@gmail.com>\n"
+"Language-Team: Catalan (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-embuary/ca_es/>\n"
+"Language: ca_es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.12.2\n"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31000"
+msgid "Home"
+msgstr "Inici"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31001"
+msgid "Misc."
+msgstr "Diversos"
+
+#: /xml/MyVideoNav.xml
+msgctxt "#31002"
+msgid "More like this"
+msgstr "Més com aquest"
+
+#: /xml/DialogKeyboard.xml
+msgctxt "#31003"
+msgid "Suggestions"
+msgstr "Suggeriments"
+
+#: /xml/Embuary_Wide_View_50.xml
+msgctxt "#31004"
+msgid "Wide"
+msgstr "Ample"
+
+#: /xml/Embuary_Square_View_52.xml
+msgctxt "#31005"
+msgid "Square"
+msgstr "Quadrat"
+
+#: /xml/Embuary_Season_View_54.xml
+msgctxt "#31006"
+msgid "Season"
+msgstr "Temporada"
+
+#: /xml/Embuary_Episode_View_55.xml
+msgctxt "#31007"
+msgid "Episode"
+msgstr "Episodi"
+
+#: /xml/MyVideoNav.xml
+msgctxt "#31008"
+msgid "Filter-String"
+msgstr "Cadena de filtre"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31009"
+msgid "Watch again"
+msgstr "Torna-ho a veure"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31010"
+msgid "Watch now"
+msgstr "Mira-ho ara"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31011"
+msgid "Browse TV show"
+msgstr "Explora la sèrie"
+
+#: /xml/Embuary_InfoDialog.xml
+msgctxt "#31012"
+msgid "Next up"
+msgstr "A continuació"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31013"
+msgid "Browse season"
+msgstr "Explora la temporada"
+
+#: /xml/Embuary_Season_View_54.xml
+msgctxt "#31014"
+msgid "Info dialog"
+msgstr "Diàleg d'informació"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31015"
+msgid "Holiday themes"
+msgstr "Temes festius"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31016"
+msgid "Enable widget bounce animation on focus"
+msgstr "Habilita l'animació de rebot dels ginys en seleccionar-los"
+
+#: /xml/Custom_1121_TVShowHub.xml
+msgctxt "#31017"
+msgid "Recommended"
+msgstr "Recomanat"
+
+#: /xml/Custom_1121_TVShowHub.xml
+msgctxt "#31018"
+msgid "Because you watched"
+msgstr "Perquè heu vist"
+
+#: /xml/MyPVRChannels.xml
+msgctxt "#31019"
+msgid "Show hidden"
+msgstr "Mosta els ocults"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31020"
+msgid "Tune in"
+msgstr "Sintonitza"
+
+#: /xml/DialogPVRInfo.xml
+msgctxt "#31021"
+msgid "Similar titles"
+msgstr "Títols semblants"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31022"
+msgid "Encrypted channel"
+msgstr "Canal xifrat"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31023"
+msgid "Recording active"
+msgstr "Enregistrament actiu"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31024"
+msgid "Timer active"
+msgstr "Temporitzador actiu"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31025"
+msgid "Repeating timer"
+msgstr "Temporitzador periòdic"
+
+#: /xml/Custom_1122_MusicHub.xml
+msgctxt "#31026"
+msgid "All music"
+msgstr "Tota la música"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31027"
+msgid "Custom shortcuts"
+msgstr "Dreceres personalitzades"
+
+#: /xml/Custom_1120_MovieHub.xml
+msgctxt "#31028"
+msgid "Menu configuration"
+msgstr "Configuració del menú"
+
+#: /xml/Custom_1122_MusicHub.xml
+msgctxt "#31029"
+msgid "Music library"
+msgstr "Biblioteca de música"
+
+#: /xml/Custom_1124_PVRHub.xml
+msgctxt "#31030"
+msgid "Last tuned channels"
+msgstr "Últims canals sintonitzats"
+
+#: /xml/MyPVRRecordings.xml
+msgctxt "#31031"
+msgid "Folder structure"
+msgstr "Estructura de carpetes"
+
+#: /xml/MyPVRRecordings.xml
+msgctxt "#31032"
+msgid "Show deleted"
+msgstr "Mostra els suprimits"
+
+#: /xml/DialogAddonInfo.xml
+msgctxt "#31033"
+msgid "Creator"
+msgstr "Creador"
+
+#: /xml/DialogAddonInfo.xml
+msgctxt "#31034"
+msgid "Full description"
+msgstr "Descripció completa"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31035"
+msgid "Add-on broken"
+msgstr "Complement trencat"
+
+#: /xml/SettingsCategory.xml
+msgctxt "#31036"
+msgid "Settings mode"
+msgstr "Mode de configuració"
+
+#: /xml/VideoOSD.xml
+msgctxt "#31037"
+msgid "Ends at"
+msgstr "Acaba a les"
+
+#: /xml/VideoOSD.xml
+msgctxt "#31038"
+msgid "Timeshift"
+msgstr "Salts en el temps"
+
+#: /xml/VideoOSD.xml
+msgctxt "#31039"
+msgid "Audio settings"
+msgstr "Configuració d'àudio"
+
+#: /xml/VideoOSD.xml
+msgctxt "#31040"
+msgid "Subtitle settings"
+msgstr "Configuració dels subtítols"
+
+#: /xml/VideoOSD.xml
+msgctxt "#31041"
+msgid "Stats for nerds"
+msgstr "Estadístiques per a experts"
+
+#: /xml/Custom_1124_PVRHub.xml
+msgctxt "#31042"
+msgid "Live TV"
+msgstr "TV en directe"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31043"
+msgid "Muted"
+msgstr "Silenciat"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31044"
+msgid "Parent folder"
+msgstr "Carpeta superior"
+
+#: /xml/DialogPlayerProcessInfo.xml
+msgctxt "#31045"
+msgid "Memory usage"
+msgstr "Ús de la memòria"
+
+#: /xml/DialogPlayerProcessInfo.xml
+msgctxt "#31046"
+msgid "Video decoder"
+msgstr "Descodificador de vídeo"
+
+#: /xml/DialogPlayerProcessInfo.xml
+msgctxt "#31047"
+msgid "Pixel format"
+msgstr "Format del píxel"
+
+#: /xml/DialogPlayerProcessInfo.xml
+msgctxt "#31048"
+msgid "Deinterlacing method"
+msgstr "Mètode de desentrellaçat"
+
+#: /xml/DialogPlayerProcessInfo.xml
+msgctxt "#31049"
+msgid "Frames per second"
+msgstr "Fotogrames per segon"
+
+#: /xml/script-globalsearch-main.xml
+msgctxt "#31050"
+msgid "Movies containing the actor"
+msgstr "Pel·lícules amb l'actor"
+
+#: /xml/script-globalsearch-main.xml
+msgctxt "#31051"
+msgid "Movies containing the director"
+msgstr "Pel·lícules del director"
+
+#: /xml/script-globalsearch-main.xml
+msgctxt "#31052"
+msgid "New search"
+msgstr "Nova cerca"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31053"
+msgid "Once"
+msgstr "Una vegada"
+
+#: /xml/MusicOSD.xml
+msgctxt "#31054"
+msgid "Visualisation presets"
+msgstr "Visualitzacions preestablertes"
+
+#: /xml/MusicOSD.xml
+msgctxt "#31055"
+msgid "Visualisation settings"
+msgstr "Opcions de la visualització"
+
+#: /xml/MusicOSD.xml
+msgctxt "#31056"
+msgid "Randomise fanart"
+msgstr "Mostra el fanart aleatòriament"
+
+#: /xml/DialogFavourites.xml
+msgctxt "#31057"
+msgid "Number of favourites"
+msgstr "Nombre de preferits"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31058"
+msgid "Embuary settings"
+msgstr "Opcions d'Embuary"
+
+#: /xml/DialogPVRChannelManager.xml
+msgctxt "#31059"
+msgid "Toggle TV / radio"
+msgstr "Alterna TV / ràdio"
+
+#: /xml/SmartPlaylistEditor.xml
+msgctxt "#31060"
+msgid "Rules"
+msgstr "Regles"
+
+#: /xml/SmartPlaylistEditor.xml
+msgctxt "#31061"
+msgid "Set the type and add rules to create a smart playlist. These playlists are dynamic and include all media items from your database which apply to your chosen rules."
+msgstr "Establiu el tipus i afegiu les regles per crear una llista de reproducció intel·ligent. Aquestes llistes de reproducció són dinàmiques i inclouen tots els elements dels mitjans de la vostra base de dades amb l'aplicació de les vostres regles triades."
+
+#: /xml/DialogFavourites.xml
+msgctxt "#31062"
+msgid "Favourite movies"
+msgstr "Pel·lícules preferides"
+
+#: /xml/DialogFavourites.xml
+msgctxt "#31063"
+msgid "Kodi favourites"
+msgstr "Preferits de Kodi"
+
+#: /xml/DialogFavourites.xml
+msgctxt "#31064"
+msgid "Favourite TV shows"
+msgstr "Sèries preferides"
+
+#: /xml/DialogFavourites.xml
+msgctxt "#31065"
+msgid "Favourite episodes"
+msgstr "Episodis preferits"
+
+#: /xml/MyWeather.xml
+msgctxt "#31066"
+msgid "Location"
+msgstr "Ubicació"
+
+#: /xml/MyMusicPlaylistEditor.xml
+msgctxt "#31067"
+msgid "Load"
+msgstr "Carrega"
+
+#: /xml/MyMusicPlaylistEditor.xml
+msgctxt "#31068"
+msgid "Number of tracks in current playlist"
+msgstr "Nombre de pistes de la llista de reproducció actual"
+
+#: /xml/Embuary_Season_View_54.xml
+msgctxt "#31069"
+msgid "Back"
+msgstr "Enrere"
+
+#: /xml/DialogPVRChannelsOSD.xml
+msgctxt "#31070"
+msgid "Channel group"
+msgstr "Grup del canal"
+
+#: /xml/VideoOSD.xml
+msgctxt "#31071"
+msgid "Channel guide"
+msgstr "Guia de canals"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31072"
+msgid "Local search"
+msgstr "Cerca local"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31073"
+msgid "EmbyCon: Search for movies"
+msgstr "EmbyCon: Cerca pel·lícules"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31074"
+msgid "EmbyCon: Search for TV shows"
+msgstr "EmbyCon: Cerca sèries"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31075"
+msgid "EmbyCon: Search for episodes"
+msgstr "EmbyCon: Cerca episodis"
+
+#: /xml/Custom_1110_testwindow.xml
+msgctxt "#31076"
+msgid "Stop playback"
+msgstr "Atura la reproducció"
+
+#: /xml/script-nextup-notification-PostPlayInfo.xml
+msgctxt "#31077"
+msgid "seconds"
+msgstr "segons"
+
+#: /xml/script-nextup-notification-PostPlayInfo.xml
+msgctxt "#31078"
+msgid "Playback starts in"
+msgstr "La reproducció comença d'aquí a"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31079"
+msgid "Next episode"
+msgstr "Episodi Següent"
+
+#: /xml/Home.xml
+msgctxt "#31080"
+msgid "Continue watching"
+msgstr "Continua mirant"
+
+#: /xml/Home.xml
+msgctxt "#31081"
+msgid "Recently updated TV shows"
+msgstr "Sèries actualitzades recentment"
+
+#: /xml/Custom_1124_PVRHub.xml
+msgctxt "#31082"
+msgid "Last tuned radio channels"
+msgstr "Últims canals de ràdio sintonitzats"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31083"
+msgid "Widgets"
+msgstr "Ginys"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31084"
+msgid "Show custom shortcuts in Emby nodes"
+msgstr "Mostra les dreceres personalitzades als nodes d'Emby"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31085"
+msgid "Show EmbyCon source label"
+msgstr "Mostra l'etiqueta de la font d'EmbyCon"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31086"
+msgid "Default widgets"
+msgstr "Ginys per defecte"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31087"
+msgid "Show fanarts in the background"
+msgstr "Mostra el fanart al fons"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31088"
+msgid "Show video playback in the background"
+msgstr "Mostra la reproducció de vídeo al fons"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31089"
+msgid "minutes"
+msgstr "minuts"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31090"
+msgid "minute"
+msgstr "minut"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31091"
+msgid "Welcome to Embuary"
+msgstr "Us donem la benvinguda a Embuary"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31092"
+msgid "This skin is designed to simulate the web gui experience of Emby. In order to get everything running as it should, it's recommended to set the following Kodi options:"
+msgstr "Aquesta aparença està dissenyada per simular l'experiència de la interfície web d'Emby. Perquè tot funcioni com cal, es recomana establir les opcions de Kodi següents:"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31093"
+msgid "OK, do it for me"
+msgstr "D'acord, fes-ho per mi"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31094"
+msgid "No, I'll keep my config"
+msgstr "No, mantindré la meva configuració"
+
+#: /xml/Embuary_HeaderBar.xml
+msgctxt "#31095"
+msgid "Pause playback"
+msgstr "Posa la reproducció en pausa"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31096"
+msgid "Resume playback"
+msgstr "Reprèn la reproducció"
+
+#: /xml/Custom_1120_MovieHub.xml
+msgctxt "#31097"
+msgid "Movies in the Top 250"
+msgstr "Pel·lícules de les 250 millors"
+
+#: /xml/Custom_1121_TVShowHub.xml
+msgctxt "#31098"
+msgid "TV shows in the Top 250"
+msgstr "Sèries de les 250 millors"
+
+#: /xml/Embuary_Widgets.xml
+msgctxt "#31099"
+msgid "Widget layout"
+msgstr "Disposició dels ginys"
+
+#: /xml/Embuary_Widgets.xml
+msgctxt "#31100"
+msgid "Position"
+msgstr "Posició"
+
+#: /xml/Embuary_Widgets.xml
+msgctxt "#31101"
+msgid "Layout"
+msgstr "Disposició"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31102"
+msgid "Background settings"
+msgstr "Opcions del fons"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31103"
+msgid "Widget settings"
+msgstr "Opcions dels ginys"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31104"
+msgid "Use own static background image"
+msgstr "Utilitza una imatge de fons estàtica pròpia"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31105"
+msgid "Change background, header and other misc. settings of Embuary."
+msgstr "Canvieu el fons, la capçalera i altres opcions diverses d'Embuary."
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31106"
+msgid "Configure home & side panel menu items and general widget limitations."
+msgstr "Configureu els elements del menú d'inici i del plafó lateral i les limitacions generals dels ginys."
+
+#: /xml/Custom_1111_PositionItemSelector.xml
+msgctxt "#31107"
+msgid "Select content"
+msgstr "Selecciona el contingut"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31108"
+msgid "Event log"
+msgstr "Registre d'esdeveniments"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31109"
+msgid "Header bar"
+msgstr "Barra de capçalera"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31110"
+msgid "Show current temperature (if available)"
+msgstr "Mostra la temperatura actual (si està disponible)"
+
+#: /xml/Embuary_HeaderBar.xml
+msgctxt "#31111"
+msgid "Change location"
+msgstr "Canviar ubicació"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31112"
+msgid "Kiosk mode"
+msgstr "Mode Quiosc"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31113"
+msgid "Show button to change the EmbyCon user"
+msgstr "Mostra el botó per canviar l'usuari d'EmbyCon"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31114"
+msgid "Show update library button"
+msgstr "Mostra el botó d'actualitzar la biblioteca"
+
+#: /xml/AddonBrowser.xml
+msgctxt "#31115"
+msgid "Switch to file mode"
+msgstr "Canvia al mode de fitxers"
+
+#: /xml/AddonBrowser.xml
+msgctxt "#31116"
+msgid "Unlock shares"
+msgstr "Desbloqueja els orígens"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31117"
+msgid "Replace device name in the header bar"
+msgstr "Substitueix el nom del dispositiu a la barra de capçalera"
+
+#: /xml/Custom_1121_TVShowHub.xml
+msgctxt "#31118"
+msgid "EmbyCon sources"
+msgstr "Fonts d'EmbyCon"
+
+#: /xml/DialogPVRChannelsOSD.xml
+msgctxt "#31119"
+msgid "Previous group"
+msgstr "Grup anterior"
+
+#: /xml/DialogPVRChannelsOSD.xml
+msgctxt "#31120"
+msgid "Next group"
+msgstr "Grup següent"
+
+#: /xml/MusicVisualisation.xml
+msgctxt "#31121"
+msgid "Rewinding"
+msgstr "Rebobinant"
+
+#: /xml/MusicVisualisation.xml
+msgctxt "#31122"
+msgid "Forwarding"
+msgstr "Avanç ràpid"
+
+#: /xml/PlayerControls.xml
+msgctxt "#31123"
+msgid "Show playlist"
+msgstr "Mostra la llista de reproducció"
+
+#: /xml/Settings.xml
+msgctxt "#31124"
+msgid "LibreELEC"
+msgstr "LibreELEC"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31125"
+msgid "Custom widgets"
+msgstr "Ginys personalitzats"
+
+#: /xml/MyPics.xml
+msgctxt "#31126"
+msgid "Randomise slideshow"
+msgstr "Aleatoritza la presentació de diapositives"
+
+#: /xml/Custom_1112_MainMenuReset.xml
+msgctxt "#31127"
+msgid "Restored default widgets"
+msgstr "S'han restaurat els ginys per defecte"
+
+#: /xml/AddonBrowser.xml
+msgctxt "#31128"
+msgid "Hide broken addons"
+msgstr "Oculta els complements trencats"
+
+#: /xml/Custom_1123_AddonHub.xml
+msgctxt "#31129"
+msgid "Update local addons"
+msgstr "Actualitza els complements locals"
+
+#: /xml/script-nextup-notification-StillWatchingInfo.xml
+msgctxt "#31130"
+msgid "Still watching?"
+msgstr "Encara ho esteu mirant?"
+
+#: /xml/Custom_1118_ct.xml
+msgctxt "#31131"
+msgid "Attention"
+msgstr "Atenció"
+
+#: /xml/Custom_1118_ct.xml
+msgctxt "#31132"
+msgid "It seems that you have one ore more blacklisted plugins installed. This skin has been designed for a legal usage of Kodi and I - and all the other skin contributers - do not want be associated with such tools. Please check the kodi.tv community if you need any assistance to remove them."
+msgstr "Sembla que teniu instal·lats un o més complements de la llista de bloqueig. Aquesta aparença s'ha dissenyat per a un ús legal de Kodi i jo (i tots els altres col·laboradors de l'aparença) no volem que se'ns associï amb aquesta mena d'eines. Consulteu la comunitat de kodi.tv si necessiteu ajuda per eliminar-los."
+
+#: /xml/AddonBrowser.xml
+msgctxt "#31133"
+msgid "Language filter"
+msgstr "Filtre d'idioma"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31134"
+msgid "Side panel"
+msgstr "Plafó lateral"
+
+#: /xml/DialogAddonSettings.xml
+msgctxt "#31135"
+msgid "Restore defaults"
+msgstr "Restaura els valors per defecte"
+
+#: /xml/DialogAddonSettings.xml
+msgctxt "#31136"
+msgid "Setting changes are only applied after saving"
+msgstr "Els canvis en la configuració només s'apliquen després de desar"
+
+#: /xml/script-embuary-video.xml
+msgctxt "#31137"
+msgid "Awards"
+msgstr "Premis"
+
+#: /xml/script-embuary-video.xml
+msgctxt "#31138"
+msgid "Retail release"
+msgstr "Llançament comercial"
+
+#: /xml/DialogAddonSettings.xml
+msgctxt "#31139"
+msgid "Do you want to apply unsaved changes?"
+msgstr "Voleu aplicar els canvis no desats?"
+
+#: /xml/DialogAddonSettings.xml
+msgctxt "#31140"
+msgid "Add-on settings not saved"
+msgstr "No s'han desat les opcions del complement"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31141"
+msgid "Rumored"
+msgstr "Rumor"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31142"
+msgid "Planned"
+msgstr "Prevista"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31143"
+msgid "In production"
+msgstr "En producció"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31144"
+msgid "Post production"
+msgstr "Postproducció"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31145"
+msgid "Released"
+msgstr "Publicat"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31146"
+msgid "Canceled"
+msgstr "Cancel·lada"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31147"
+msgid "Returning series"
+msgstr "Sèrie en curs"
+
+#: /xml/DialogSubtitles.xml
+msgctxt "#31148"
+msgid "Available sutbtitles"
+msgstr "Subtítols disponibles"
+
+#: /xml/DialogSubtitles.xml
+msgctxt "#31149"
+msgid "Installed subtitle services"
+msgstr "Serveis de subtítols instal·lats"
+
+#: /xml/DialogSubtitles.xml
+msgctxt "#31150"
+msgid "Local subtitles are available for this video."
+msgstr "Hi ha subtítols locals disponibles per a aquest vídeo."
+
+#: /xml/Embuary_Widgets.xml
+msgctxt "#31151"
+msgid "Nr."
+msgstr "Núm."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31152"
+msgid "Hub shortcuts"
+msgstr "Dreceres dels centres"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31153"
+msgid "Hide widgets and use fullscreen panel layout for the main menu"
+msgstr "Oculta els ginys i utilitza la disposició de plafó a pantalla completa per al menú principal"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31154"
+msgid "Next aired"
+msgstr "Següent emissió"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31155"
+msgid "Show library item edit buttons in info dialogs"
+msgstr "Mostra els botons d'edició dels elements de la biblioteca als diàlegs d'informació"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31156"
+msgid "No further program information available"
+msgstr "No hi ha més informació disponible del programa"
+
+#: /xml/Custom_1115_Search.xml
+msgctxt "#31157"
+msgid "Persons named"
+msgstr "Persones anomenades"
+
+#: /shortcuts/mainmenu.DATA.xml
+msgctxt "#31158"
+msgid "Custom item"
+msgstr "Element personalitzat"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31159"
+msgid "No label"
+msgstr "Sense etiqueta"
+
+#: /shortcuts/moviehub.DATA.xml
+msgctxt "#31160"
+msgid "Movies - EmbyCon"
+msgstr "Pel·lícules - EmbyCon"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31161"
+msgid "Free receivable channel"
+msgstr "Canal en obert"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31162"
+msgid "Searching for updates"
+msgstr "S'estan cercant actualitzacions"
+
+#: /xml/DialogPVRGroupManager.xml
+msgctxt "#31163"
+msgid "Unmapped channels"
+msgstr "Canals no assignats"
+
+#: /xml/DialogPVRGroupManager.xml
+msgctxt "#31164"
+msgid "Mapped channels"
+msgstr "Canals assignats"
+
+#: /xml/DialogPVRGroupManager.xml
+msgctxt "#31165"
+msgid "Delete group"
+msgstr "Elimina el grup"
+
+#: /xml/DialogPVRGroupManager.xml
+msgctxt "#31166"
+msgid "Add group"
+msgstr "Afegeix un grup"
+
+#: /xml/DialogPVRGroupManager.xml
+msgctxt "#31167"
+msgid "Rename group"
+msgstr "Canvia el nom del grup"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31168"
+msgid "Show music videos button"
+msgstr "Mostra el botó de vídeos musicals"
+
+#: /xml/Custom_1120_MovieHub.xml
+msgctxt "#31169"
+msgid "Collections"
+msgstr "Col·leccions"
+
+#: /xml/script-embuary-person.xml
+msgctxt "#31170"
+msgid "Place of birth"
+msgstr "Lloc de naixement"
+
+#: /xml/script-embuary-person.xml
+msgctxt "#31171"
+msgid "Age"
+msgstr "Edat"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31172"
+msgid "TV show hub"
+msgstr "Centre de sèries"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31173"
+msgid "Movie hub"
+msgstr "Centre de pel·lícules"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31174"
+msgid "Music hub"
+msgstr "Centre de música"
+
+#: /xml/Custom_1145_PlaylistSelect.xml
+msgctxt "#31175"
+msgid "Video playlist"
+msgstr "Llista de reproducció de vídeo"
+
+#: /xml/Custom_1145_PlaylistSelect.xml
+msgctxt "#31176"
+msgid "Music playlist"
+msgstr "Llista de reproducció de música"
+
+#: /xml/MusicOSD.xml
+msgctxt "#31177"
+msgid "Disc art"
+msgstr "Imatge del disc"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31178"
+msgid "Custom menu entries"
+msgstr "Entrades de menú personalitzades"
+
+#: /xml/Embuary_HeaderBar.xml
+msgctxt "#31179"
+msgid "All TV shows"
+msgstr "Totes les sèries"
+
+#: /xml/Embuary_HeaderBar.xml
+msgctxt "#31180"
+msgid "All movies"
+msgstr "Totes les pel·lícules"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31181"
+msgid "Emby node"
+msgstr "Node d'Emby"
+
+#: /xml/Embuary_TagHubIncludes.xml
+msgctxt "#31182"
+msgid "Recommended TV shows"
+msgstr "Sèries recomanades"
+
+#: /xml/Custom_1130_Emby0Hub.xml
+msgctxt "#31183"
+msgid "Recommended movies"
+msgstr "Pel·lícules recomanades"
+
+#: /xml/Custom_1130_Emby0Hub.xml
+msgctxt "#31184"
+msgid "Random movies"
+msgstr "Pel·lícules a l'atzar"
+
+#: /xml/Embuary_TagHubIncludes.xml
+msgctxt "#31185"
+msgid "Random TV shows"
+msgstr "Sèries a l'atzar"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31186"
+msgid "Emby stream"
+msgstr "Transmissió d'Emby"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31187"
+msgid "Home videos & photos"
+msgstr "Vídeos i fotos domèstics"
+
+#: /xml/script-embuary-person.xml
+msgctxt "#31188"
+msgid "Filmography"
+msgstr "Filmografia"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31189"
+msgid "collection"
+msgstr "col·lecció"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31190"
+msgid "Settings backup"
+msgstr "Còpia de seguretat de la configuració"
+
+#: /xml/LoginScreen.xml
+msgctxt "#31191"
+msgid "Power options"
+msgstr "Opcions d'energia"
+
+#: /xml/Embuary_Set_View_56.xml
+msgctxt "#31192"
+msgid "Included movies"
+msgstr "Pel·lícules incloses"
+
+#: /xml/Custom_1123_AddonHub.xml
+msgctxt "#31193"
+msgid "Installed add-ons"
+msgstr "Complements instal·lats"
+
+#: /xml/Custom_1123_AddonHub.xml
+msgctxt "#31194"
+msgid "Search add-ons"
+msgstr "Cerca complements"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31195"
+msgid "Use own background image path"
+msgstr "Utilitza un camí propi per a les imatges de fons"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31196"
+msgid "Ended"
+msgstr "Finalitzat"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31197"
+msgid "Continuing"
+msgstr "En emissió"
+
+#: /xml/MyVideoNav.xml
+msgctxt "#31198"
+msgid "Hide labels"
+msgstr "Oculta les etiquetes"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31199"
+msgid "Slide"
+msgstr "Lliscament"
+
+#: /extras/skinsettings.xml
+msgctxt "#31200"
+msgid "Custom"
+msgstr "Personalitzat"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31201"
+msgid "Select position"
+msgstr "Selecciona la posició"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31202"
+msgid "Menu positions"
+msgstr "Posicions del menú"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31203"
+msgid "Default menu entries"
+msgstr "Entrades de menú per defecte"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31204"
+msgid "Reset menu to default"
+msgstr "Restableix el menú per defecte"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31205"
+msgid "Change menu thumbnails"
+msgstr "Canvia les miniatures del menú"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31206"
+msgid "Thumbnail options"
+msgstr "Opcions de les miniatures"
+
+#: /xml/Custom_1112_MainMenuReset.xml
+msgctxt "#31207"
+msgid "Restored default main menu configuration"
+msgstr "S'ha restaurat la configuració per defecte del menú principal"
+
+#: /xml/Custom_1111_PositionItemSelector.xml
+msgctxt "#31208"
+msgid "EmbyCon node"
+msgstr "Node d'EmbyCon"
+
+#: /xml/Embuary_EmbyConHubIncludes.xml
+msgctxt "#31209"
+msgid "Unwatched movies"
+msgstr "Pel·lícules no vistes"
+
+#: /xml/Embuary_EmbyConHubIncludes.xml
+msgctxt "#31210"
+msgid "Unwatched TV shows"
+msgstr "Sèries no vistes"
+
+#: /xml/Embuary_EmbyConHubIncludes.xml
+msgctxt "#31211"
+msgid "Recently played songs"
+msgstr "Cançons reproduïdes recentment"
+
+#: /xml/Embuary_EmbyConHubIncludes.xml
+msgctxt "#31212"
+msgid "Favourite artists"
+msgstr "Artistes preferits"
+
+#: /xml/Embuary_EmbyConHubIncludes.xml
+msgctxt "#31213"
+msgid "Favourite albums"
+msgstr "Àlbums preferits"
+
+#: /xml/Embuary_EmbyConHubIncludes.xml
+msgctxt "#31214"
+msgid "Favourite songs"
+msgstr "Cançons preferides"
+
+#: /xml/Embuary_EmbyConHubIncludes.xml
+msgctxt "#31215"
+msgid "Often played songs"
+msgstr "Cançons reproduïdes sovint"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31216"
+msgid "Reset widget configuration to default"
+msgstr "Restableix la configuració dels ginys per defecte"
+
+#: /xml/Custom_1112_Reset.xml
+msgctxt "#31217"
+msgid "Build default skin configuartion"
+msgstr "Genera la configuració per defecte de l'aparença"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31218"
+msgid "Edit current configuration"
+msgstr "Edita la configuració actual"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31219"
+msgid "Horizontal"
+msgstr "Horitzontal"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31220"
+msgid "Vertical"
+msgstr "Vertical"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31221"
+msgid "Use EPG thumbnails for PVR widgets (if available)"
+msgstr "Utilitza les miniatures de la guia per als ginys de PVR (si estan disponibles)"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31222"
+msgid "Support at emby.media"
+msgstr "Assistència a emby.media"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31223"
+msgid "Configure shortcuts of the power menu."
+msgstr "Configureu les dreceres del menú d'energia."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31224"
+msgid "Power menu"
+msgstr "Menú d'energia"
+
+#: /xml/DialogButtonMenu.xml
+msgctxt "#31225"
+msgid "EmbyCon login"
+msgstr "Autenticació a EmbyCon"
+
+#: /xml/DialogButtonMenu.xml
+msgctxt "#31226"
+msgid "Change EmbyCon user"
+msgstr "Canvia l'usuari d'EmbyCon"
+
+#: /xml/Embuary_InfoDialog.xml
+msgctxt "#31227"
+msgid "Play album"
+msgstr "Reprodueix l'àlbum"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31228"
+msgid "Search result provider"
+msgstr "Proveïdor de resultats de cerca"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31229"
+msgid "Create and manage your own widgets source. Please note that each widget has to be manually assigned to the chosen window."
+msgstr "Creeu i gestioneu la vostra pròpia font de ginys. Tingueu en compte que cada giny s'ha d'assignar manualment a la finestra triada."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31230"
+msgid "Hide thumbnails of unwatched episodes"
+msgstr "Oculta les miniatures dels episodis no vistos"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31231"
+msgid "Pause video playback while the player info screen is active"
+msgstr "Posa en pausa la reproducció de vídeo mentre la pantalla d'informació del reproductor està activa"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31232"
+msgid "Custom hub"
+msgstr "Centre personalitzat"
+
+#: /xml/Custom_1115_Search.xml
+msgctxt "#31233"
+msgid "Movies starring"
+msgstr "Pel·lícules protagonitzades per"
+
+#: /xml/Custom_1115_Search.xml
+msgctxt "#31234"
+msgid "TV shows starring"
+msgstr "Sèries protagonitzades per"
+
+#: /xml/Custom_1115_Search.xml
+msgctxt "#31235"
+msgid "Directed by"
+msgstr "Dirigida per"
+
+#: /xml/Custom_1115_Search.xml
+msgctxt "#31236"
+msgid "Episodes starring"
+msgstr "Episodis protagonitzats per"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31237"
+msgid "Available items starring the chosen actor"
+msgstr "Elements disponibles protagonitzats per l'actor triat"
+
+#: /xml/script-embuary-person.xml
+msgctxt "#31238"
+msgid "Facts"
+msgstr "Dades"
+
+#: /shortcuts/tvshowhub.DATA.xml
+msgctxt "#31239"
+msgid "TV shows - EmbyCon"
+msgstr "Sèries - EmbyCon"
+
+#: /shortcuts/musichub.DATA.xml
+msgctxt "#31240"
+msgid "Artists - EmbyCon"
+msgstr "Artistes - EmbyCon"
+
+#: /shortcuts/musichub.DATA.xml
+msgctxt "#31241"
+msgid "Albums - EmbyCon"
+msgstr "Àlbums - EmbyCon"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31242"
+msgid "Repositories"
+msgstr "Dipòsits"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31243"
+msgid "Install from zip"
+msgstr "Instal·la des d'un fitxer zip"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31244"
+msgid "Edit menu configuration"
+msgstr "Edita la configuració del menú"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31245"
+msgid "Edit widget configuration"
+msgstr "Edita la configuració dels ginys"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31246"
+msgid "Hubs"
+msgstr "Centres"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31247"
+msgid "Menus & widgets"
+msgstr "Menús i ginys"
+
+#: /xml/Custom_1110_PositionSelector.xml
+msgctxt "#31248"
+msgid "Reset widgets to default"
+msgstr "Restableix els ginys per defecte"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31249"
+msgid "Window configuration"
+msgstr "Configuració de les finestres"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31250"
+msgid "Automatically switch to full screen when starting playback"
+msgstr "Passa automàticament a pantalla completa en iniciar la reproducció"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31251"
+msgid "Add-on hub"
+msgstr "Centre de complements"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31252"
+msgid "PVR hub"
+msgstr "Centre de PVR"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31253"
+msgid "hub"
+msgstr "centre"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31254"
+msgid "Hide main menu and only show widgets"
+msgstr "Oculta el menú principal i mostra només els ginys"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31255"
+msgid "Cinema mode"
+msgstr "Mode cinema"
+
+#: /xml/Embuary_WidgetTemplates.xml
+msgctxt "#31256"
+msgid "On right now"
+msgstr "En emissió ara"
+
+#: /shortcuts/overrides.xml
+msgctxt "#31257"
+msgid "Try to use an Emby styled artwork"
+msgstr "Intenta utilitzar imatges a l'estil d'Emby"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31258"
+msgid "Special"
+msgstr "Especial"
+
+#: /xml/Embuary_InfoDialog.xml
+msgctxt "#31259"
+msgid "More from season"
+msgstr "Més de la temporada"
+
+#: /xml/LoginScreen.xml
+msgctxt "#31260"
+msgid "Please login"
+msgstr "Autentiqueu-vos"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31261"
+msgid "Main menu"
+msgstr "Menú principal"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31262"
+msgid "Audio books"
+msgstr "Audiollibres"
+
+#: /xml/script-skin_helper_service-ColorPicker.xml
+msgctxt "#31263"
+msgid "Color palette"
+msgstr "Paleta de colors"
+
+#: /xml/script-skin_helper_service-ColorPicker.xml
+msgctxt "#31264"
+msgid "Opacity"
+msgstr "Opacitat"
+
+#: /xml/script-skin_helper_service-ColorPicker.xml
+msgctxt "#31265"
+msgid "Current color"
+msgstr "Color actual"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31266"
+msgid "Custom colors"
+msgstr "Colors personalitzats"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31267"
+msgid "Accent color"
+msgstr "Color d'accent"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31268"
+msgid "Player element color"
+msgstr "Color dels elements del reproductor"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31269"
+msgid "Item fallback background color"
+msgstr "Color de fons alternatiu dels elements"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31270"
+msgid "Button focused color"
+msgstr "Color del botó seleccionat"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31271"
+msgid "Background opacity"
+msgstr "Opacitat del fons"
+
+#: /xml/script-skin_helper_service-ColorPicker.xml
+msgctxt "#31272"
+msgid "Set for all"
+msgstr "Aplica-ho a tots"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31273"
+msgid "Required add-ons and dependencies"
+msgstr "Complements i dependències necessaris"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31274"
+msgid "Supported optional add-ons"
+msgstr "Complements opcionals compatibles"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31275"
+msgid "List of installed dependencies and supported add-ons. Missing items can be installed from here."
+msgstr "Llista de dependències instal·lades i complements compatibles. Els elements que falten es poden instal·lar des d'aquí."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31276"
+msgid "Dependencies & add-ons"
+msgstr "Dependències i complements"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31277"
+msgid "Hide video OSD while playback is paused"
+msgstr "Oculta l'OSD de vídeo mentre la reproducció està en pausa"
+
+#: /xml/Embuary_WidgetTemplates.xml
+msgctxt "#31278"
+msgid "Suggestions by genre"
+msgstr "Suggeriments per gènere"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31279"
+msgid "Library tag hubs"
+msgstr "Centres d'etiquetes de la biblioteca"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31280"
+msgid "Edit TV show widget configuration"
+msgstr "Edita la configuració dels ginys de sèries"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31281"
+msgid "Edit movie widget configuration"
+msgstr "Edita la configuració dels ginys de pel·lícules"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31282"
+msgid "EmbyCon nodes"
+msgstr "Nodes d'EmbyCon"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31283"
+msgid "Edit music widget configuration"
+msgstr "Edita la configuració dels ginys de música"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31284"
+msgid "No items found"
+msgstr "No s'ha trobat cap element"
+
+#: /xml/Embuary_Widgets.xml
+msgctxt "#31285"
+msgid "No channels found"
+msgstr "No s'ha trobat cap canal"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31286"
+msgid "Limit items of default widgets"
+msgstr "Limita els elements dels ginys per defecte"
+
+#: /xml/Embuary_InfoDialog.xml
+msgctxt "#31287"
+msgid "More movies directed by"
+msgstr "Més pel·lícules dirigides per"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31288"
+msgid "Limit"
+msgstr "Límit"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31289"
+msgid "not configured yet"
+msgstr "encara no configurat"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31290"
+msgid "Config"
+msgstr "Configuració"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31291"
+msgid "Spooky suggestions"
+msgstr "Suggeriments de por"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31292"
+msgid "Holiday season suggestions"
+msgstr "Suggeriments per a les festes"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31293"
+msgid "Enable suggestion widgets"
+msgstr "Habilita els ginys de suggeriments"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31294"
+msgid "Enable startup sound"
+msgstr "Habilita el so d'inici"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31295"
+msgid "Enable holiday themes"
+msgstr "Habilita els temes festius"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31296"
+msgid "Useful links for support, to report issues or if you want to help to translate the skin to your language."
+msgstr "Enllaços útils per obtenir suport, informar de problemes o si voleu ajudar a traduir l'aparença al vostre idioma."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31297"
+msgid "Support at kodi.tv"
+msgstr "Suport a kodi.tv"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31298"
+msgid "Support & translations"
+msgstr "Suport i traduccions"
+
+#: /xml/Embuary_Settings.xml
+msgctxt "#31299"
+msgid "Update Kodi"
+msgstr "Actualitza Kodi"
+
+#: /xml/Embuary_HomeIncludes.xml
+msgctxt "#31300"
+msgid "My media"
+msgstr "El meu contingut multimèdia"
+
+#: /xml/Embuary_WidgetTemplates.xml
+msgctxt "#31301"
+msgid "Latest movies"
+msgstr "Últimes pel·lícules"
+
+#: /xml/Embuary_WidgetTemplates.xml
+msgctxt "#31302"
+msgid "Latest TV shows"
+msgstr "Últimes sèries"
+
+#: /xml/Embuary_WidgetTemplates.xml
+msgctxt "#31303"
+msgid "Latest albums"
+msgstr "Últims àlbums"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31304"
+msgid "Search TV guide"
+msgstr "Cerca a la guia de TV"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31305"
+msgid "No color set"
+msgstr "No s'ha definit cap color"
+
+#: /xml/script-skinshortcuts.xml
+msgctxt "#31306"
+msgid "Replace default thumbnail"
+msgstr "Substitueix la miniatura per defecte"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31307"
+msgid "More specials"
+msgstr "Més especials"
+
+#: /xml/script-skinshortcuts.xml
+msgctxt "#31308"
+msgid "Thumbnail aspect ratio"
+msgstr "Relació d'aspecte de la miniatura"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31309"
+msgid "scale"
+msgstr "escala"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31310"
+msgid "stretch"
+msgstr "estira"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31311"
+msgid "keep"
+msgstr "mantén"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31312"
+msgid "Disable 'Skin Helper Service' add-on packages"
+msgstr "Inhabilita els paquets de complements «Skin Helper Service»"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31313"
+msgid "Enable 'Skin Helper Service' add-on packages"
+msgstr "Habilita els paquets de complements «Skin Helper Service»"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31314"
+msgid "To prevent speed penalties and issues it's recommended to disable the following add-ons:[CR][CR][COLOR blue]• script.module.metadatautils[CR]• script.skin.helper.service[CR]• script.skin.helper.widgets[CR]• script.skin.helper.backgrounds[/COLOR]"
+msgstr "Per evitar pèrdues de velocitat i problemes, es recomana inhabilitar els complements següents:[CR][CR][COLOR blue]• script.module.metadatautils[CR]• script.skin.helper.service[CR]• script.skin.helper.widgets[CR]• script.skin.helper.backgrounds[/COLOR]"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31315"
+msgid "Do you really want to enable them?"
+msgstr "Segur que els voleu habilitar?"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31316"
+msgid "Do you really want to disable them?"
+msgstr "Segur que els voleu inhabilitar?"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31317"
+msgid "Enable channel labeling for EPG thumbnails"
+msgstr "Habilita l'etiquetatge de canals a les miniatures de la guia"
+
+#: /xml/script-embuary-video.xml
+msgctxt "#31318"
+msgid "Premiere"
+msgstr "Estrena"
+
+#: /xml/script-embuary-video.xml
+msgctxt "#31319"
+msgid "Budget"
+msgstr "Pressupost"
+
+#: /xml/script-embuary-video.xml
+msgctxt "#31320"
+msgid "Revenue"
+msgstr "Recaptació"
+
+#: /xml/script-embuary-video.xml
+msgctxt "#31321"
+msgid "Crew"
+msgstr "Equip tècnic"
+
+#: /xml/Embuary_InfoDialog.xml
+msgctxt "#31322"
+msgid "More seasons"
+msgstr "Més temporades"
+
+#: /xml/Embuary_BigList_View_59.xml
+msgctxt "#31323"
+msgid "Shuffle"
+msgstr "Ordre aleatori"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31324"
+msgid "Intro folder"
+msgstr "Carpeta d'introduccions"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31325"
+msgid "Number of trailers"
+msgstr "Nombre de tràilers"
+
+#: /xml/DialogContextMenu.xml
+msgctxt "#31326"
+msgid "Play with cinema mode"
+msgstr "Reprodueix amb el mode cinema"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31327"
+msgid "Use cinema mode when starting playback via info dialog, play buttons or default widgets"
+msgstr "Utilitza el mode cinema en iniciar la reproducció des del diàleg d'informació, els botons de reproducció o els ginys per defecte"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31328"
+msgid "Enable and disable items of the shutdown menu."
+msgstr "Habiliteu i inhabiliteu els elements del menú d'apagada."
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31329"
+msgid "Change the behaviour of playback and media actions."
+msgstr "Canvieu el comportament de la reproducció i de les accions multimèdia."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31330"
+msgid "Playback & media"
+msgstr "Reproducció i multimèdia"
+
+#: /xml/SkinSettings.xml
+msgctxt "#31331"
+msgid "Home and hubs"
+msgstr "Inici i centres"
+
+#: /xml/DialogKeyboard.xml
+msgctxt "#31332"
+msgid "The updated hub label will be shown on the next opening of the menu editor"
+msgstr "L'etiqueta actualitzada del centre es mostrarà el pròxim cop que obriu l'editor de menús"
+
+#: /xml/Embuary_MetaIncludes.xml
+msgctxt "#31333"
+msgid "Enabled auto updating"
+msgstr "S'ha habilitat l'actualització automàtica"
+
+#: /xml/Embuary_InfoDialog.xml
+msgctxt "#31334"
+msgid "More available items with"
+msgstr "Més elements disponibles amb"
+
+#: /xml/PlayerControls.xml
+msgctxt "#31335"
+msgid "Eject disc"
+msgstr "Expulsa el disc"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31336"
+msgid "Show EPG thumbnail in video OSD (if available)"
+msgstr "Mostra la miniatura de la guia a l'OSD de vídeo (si n'hi ha)"
+
+#: /xml/Embuary_Settings.xml
+msgctxt "#31337"
+msgid "Upload Kodi log"
+msgstr "Puja el registre de Kodi"
+
+#: /xml/Embuary_Settings.xml
+msgctxt "#31338"
+msgid "Running services"
+msgstr "Serveis en execució"
+
+#: /xml/MusicOSD.xml
+msgctxt "#31339"
+msgid "Pan and zoom"
+msgstr "Enquadrament i zoom"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31340"
+msgid "Use available hubs as target"
+msgstr "Utilitza els centres disponibles com a destinació"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31341"
+msgid "EPG thumbnail aspect ratio"
+msgstr "Relació d'aspecte de les miniatures de la guia"
+
+#: /xml/Embuary_Settings.xml
+msgctxt "#31342"
+msgid "Embuary changelog"
+msgstr "Registre de canvis d'Embuary"
+
+#: /xml/DialogAddonInfo.xml
+msgctxt "#31343"
+msgid "Add-on news"
+msgstr "Novetats del complement"
+
+#: /xml/Embuary_Includes.xml
+msgctxt "#31344"
+msgid "Force default icon"
+msgstr "Força la icona per defecte"
+
+#: /xml/Embuary_Settings.xml
+msgctxt "#31345"
+msgid "Skin dependencies"
+msgstr "Dependències de l'aparença"
+
+#: /xml/DialogPVRChannelsOSD.xml
+msgctxt "#31346"
+msgid "On now"
+msgstr "Ara en emissió"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31347"
+msgid "Use mini EPG for channels OSD"
+msgstr "Utilitza la miniguia per a l'OSD de canals"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31348"
+msgid "very dark"
+msgstr "molt fosc"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31349"
+msgid "darker"
+msgstr "més fosc"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31350"
+msgid "dark"
+msgstr "fosc"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31351"
+msgid "bright"
+msgstr "clar"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31352"
+msgid "brighter"
+msgstr "més clar"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31353"
+msgid "very bright"
+msgstr "molt clar"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31354"
+msgid "Blur background images"
+msgstr "Desenfoca les imatges de fons"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31355"
+msgid "This feature is very expensive and should not be enabled on slow devices like a Raspberry Pi. It will also require some storage space on your drive, because each fanart is going to be processed and stored separately as blurred image in the Kodi userdata folder."
+msgstr "Aquesta funció consumeix molts recursos i no s'hauria d'habilitar en dispositius lents com ara una Raspberry Pi. També necessita una mica d'espai d'emmagatzematge a la unitat, perquè cada fanart es processarà i es desarà per separat com a imatge desenfocada a la carpeta userdata de Kodi."
+
+#: /xml/SkinSettings.xml
+msgctxt "#31356"
+msgid "Translate on transifex.com"
+msgstr "Tradueix a transifex.com"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31357"
+msgid "Live long and prosper"
+msgstr "Llarga vida i prosperitat"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31358"
+msgid "Enable cinema mode for"
+msgstr "Habilita el mode cinema per a"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31359"
+msgid "Disable mouse and touch control"
+msgstr "Inhabilita el control amb ratolí i tàctil"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31360"
+msgid "Hide parent folder items"
+msgstr "Oculta els elements de la carpeta superior"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31361"
+msgid "Always select the first unwatched season/episode"
+msgstr "Selecciona sempre la primera temporada o el primer episodi no vist"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31362"
+msgid "Set the Embuary UI navigation sounds"
+msgstr "Estableix els sons de navegació de la interfície d'Embuary"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31363"
+msgid "Please keep in mind that these settings are global and will be valid for all installed skins. But don't panic, all settings can be reverted in the Kodi settings."
+msgstr "Tingueu en compte que aquestes opcions són globals i s'aplicaran a totes les aparences instal·lades. Però no us preocupeu: totes les opcions es poden revertir a la configuració de Kodi."
+
+#: /xml/DialogPVRInfo.xml
+msgctxt "#31364"
+msgid "Timer"
+msgstr "Temporitzador"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31365"
+msgid "Stop"
+msgstr "Atura"
+
+#: /xml/Embuary_InfoDialog.xml
+msgctxt "#31366"
+msgid "More"
+msgstr "Més"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31367"
+msgid "Show channel groups in the PVR hub"
+msgstr "Mostra els grups de canals al centre de PVR"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31368"
+msgid "Blurring strength"
+msgstr "Intensitat del desenfocament"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31369"
+msgid "Intro"
+msgstr "Introducció"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31370"
+msgid "Show Emby based Rotten Tomatoes ratings (uses user ratings)"
+msgstr "Mostra les valoracions de Rotten Tomatoes basades en Emby (utilitza les valoracions dels usuaris)"
+
+#: /xml/Embuary_MetaIncludes.xml
+msgctxt "#31371"
+msgid "Created by"
+msgstr "Creat per"
+
+#: /xml/script-embuary-person.xml
+msgctxt "#31372"
+msgid "Known for"
+msgstr "Conegut per"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31373"
+msgid "male"
+msgstr "home"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31374"
+msgid "female"
+msgstr "dona"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31375"
+msgid "Configure menu and widget items of the hubs."
+msgstr "Configureu els elements del menú i dels ginys dels centres."
+
+#: /xml/Embuary_Settings.xml
+msgctxt "#31376"
+msgid "Home & side panel"
+msgstr "Inici i plafó lateral"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31377"
+msgid "Use main menu entries in the side panel"
+msgstr "Utilitza les entrades del menú principal al plafó lateral"
+
+#: /xml/Embuary_Widgets.xml
+msgctxt "#31378"
+msgid "Search themoviedb.org"
+msgstr "Cerca a themoviedb.org"
+
+#: /xml/Embuary_Widgets.xml
+msgctxt "#31379"
+msgid "Search database"
+msgstr "Cerca a la base de dades"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31380"
+msgid "items in database"
+msgstr "elements a la base de dades"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31381"
+msgid "item in database"
+msgstr "element a la base de dades"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31382"
+msgid "Guest stars"
+msgstr "Estrelles convidades"
+
+#: /xml/Embuary_WidgetTemplates.xml
+msgctxt "#31383"
+msgid "Now playing in theaters"
+msgstr "En cartellera"
+
+#: /xml/Embuary_WidgetTemplates.xml
+msgctxt "#31384"
+msgid "New movies coming soon"
+msgstr "Pròximes estrenes"
+
+#: /xml/Embuary_MetaIncludes.xml
+msgctxt "#31385"
+msgid "Added"
+msgstr "Afegit"
+
+#: /xml/Embuary_MetaIncludes.xml
+msgctxt "#31386"
+msgid "Updated"
+msgstr "Actualització"
+
+#: /xml/Custom_1112_Reset.xml
+msgctxt "#31387"
+msgid "Movie genres"
+msgstr "Gèneres de pel·lícules"
+
+#: /xml/Custom_1112_Reset.xml
+msgctxt "#31388"
+msgid "TV show genres"
+msgstr "Gèneres de sèries"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31389"
+msgid "Mixed hub"
+msgstr "Centre mixt"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31390"
+msgid "Library tag"
+msgstr "Etiqueta de la biblioteca"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31391"
+msgid "Setup"
+msgstr "Configuració inicial"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31392"
+msgid "Rerun skin setup"
+msgstr "Torna a executar la configuració inicial de l'aparença"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31393"
+msgid "Library tag based hubs"
+msgstr "Centres basats en etiquetes de la biblioteca"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31394"
+msgid "not recommended"
+msgstr "no recomanat"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31395"
+msgid "Auto populate hubs based on library tags?"
+msgstr "Voleu omplir automàticament els centres a partir de les etiquetes de la biblioteca?"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31396"
+msgid "Turn off auto whitelisting"
+msgstr "Desactiva l'addició automàtica a la llista blanca"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31397"
+msgid "Toggle enabled tags"
+msgstr "Activa o desactiva les etiquetes habilitades"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31398"
+msgid "A unique feature of Embuary is the auto generation of hubs based on existing library tags in your database (e.g. 'kids content', 'HDR videos', 'documentaries')."
+msgstr "Una funció exclusiva d'Embuary és la generació automàtica de centres a partir de les etiquetes de la biblioteca que ja hi ha a la base de dades (p. ex., «contingut infantil», «vídeos HDR», «documentals»)."
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31399"
+msgid "Since every setup is different and some people only want to have hubs for a few available tags, you can disable the ones you don't want to have populated at any time. By default future and new tags will be whitelisted automatically."
+msgstr "Com que cada instal·lació és diferent i hi ha qui només vol centres per a algunes de les etiquetes disponibles, podeu inhabilitar en qualsevol moment les que no vulgueu que s'omplin. Per defecte, les etiquetes noves i futures s'afegiran automàticament a la llista blanca."
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31400"
+msgid "Found tags"
+msgstr "Etiquetes trobades"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31401"
+msgid "Enabled tags"
+msgstr "Etiquetes habilitades"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31402"
+msgid "To get the best out-of-box experience the skin will automatically populate shipped widgets for database items like 'in progress episodes', 'recently added movies' or suggestions based on the items you have watched."
+msgstr "Per obtenir la millor experiència des del primer moment, l'aparença omplirà automàticament els ginys inclosos amb elements de la base de dades com ara «episodis en curs», «pel·lícules afegides recentment» o suggeriments basats en els elements que heu vist."
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31403"
+msgid "Important"
+msgstr "Important"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31404"
+msgid "For existing Embuary installations, this step must be performed to get everything working due to a recent update. Configured custom widgets are not removed and only need to be reassigned."
+msgstr "En les instal·lacions existents d'Embuary, cal fer aquest pas perquè tot funcioni a causa d'una actualització recent. Els ginys personalitzats configurats no s'eliminen i només cal tornar-los a assignar."
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31405"
+msgid "Apply shipped widgets and default configuration?"
+msgstr "Voleu aplicar els ginys inclosos i la configuració per defecte?"
+
+#: /xml/Embuary_SkinSettings.xml
+msgctxt "#31406"
+msgid "Edit mixed library widget configuration"
+msgstr "Edita la configuració dels ginys de la biblioteca mixta"
+
+#: /xml/DialogFavourites.xml
+msgctxt "#31407"
+msgid "Movie watchlist"
+msgstr "Llista de seguiment de pel·lícules"
+
+#: /xml/DialogFavourites.xml
+msgctxt "#31408"
+msgid "TV show watchlist"
+msgstr "Llista de seguiment de sèries"
+
+#: /xml/Embuary_Set_View_56.xml
+msgctxt "#31409"
+msgid "Favourite"
+msgstr "Preferit"
+
+#: /xml/Embuary_MetaIncludes.xml
+msgctxt "#31410"
+msgid "Disabled auto updating"
+msgstr "S'ha inhabilitat l'actualització automàtica"
+
+#: /xml/Custom_1119_StartUp.xml
+msgctxt "#31411"
+msgid "OK, add found to whitelist"
+msgstr "D'acord, afegeix les trobades a la llista blanca"
+
+#: /xml/DialogButtonMenu.xml
+msgctxt "#31412"
+msgid "Restart Kodi"
+msgstr "Reinicia Kodi"
+
+#: /xml/Embuary_Variables.xml
+msgctxt "#31413"
+msgid "Media importer"
+msgstr "Importador de contingut multimèdia"
+
+#: /xml/DialogMediaImportInfo.xml
+msgctxt "#31414"
+msgid "Sync options"
+msgstr "Opcions de sincronització"
+
+#: /xml/DialogMediaImportInfo.xml
+msgctxt "#31415"
+msgid "Provider"
+msgstr "Proveïdor"
+
+#: /xml/DialogMediaImportInfo.xml
+msgctxt "#31416"
+msgid "Media type"
+msgstr "Tipus de contingut"
